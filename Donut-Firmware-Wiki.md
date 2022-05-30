@@ -1,1 +1,0 @@
-This wiki contains compilation and usage instructions for the Donut firmware (and possibly also EL-ONE hardware).
